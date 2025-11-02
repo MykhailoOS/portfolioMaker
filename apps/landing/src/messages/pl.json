@@ -1,0 +1,102 @@
+{
+  "nav": {
+    "home": "Strona główna",
+    "templates": "Szablony",
+    "pricing": "Cennik",
+    "docs": "Dokumentacja",
+    "signIn": "Zaloguj się",
+    "signUp": "Zarejestruj się",
+    "dashboard": "Do panelu"
+  },
+  "hero": {
+    "title": "Twórz wspaniałe portfolio w minuty",
+    "subtitle": "Profesjonalny kreator portfolio z efektami 3D, edytorem mobilnym i statycznym eksportem. Bez kodowania.",
+    "ctaPrimary": "Zacznij za darmo",
+    "ctaSecondary": "Wypróbuj demo"
+  },
+  "features": {
+    "title": "Wszystko czego potrzebujesz",
+    "subtitle": "Potężne funkcje dla profesjonalnych portfolio",
+    "editor": {
+      "title": "Edytor mobilny",
+      "description": "Wygodne projektowanie na dowolnym urządzeniu"
+    },
+    "effects": {
+      "title": "3D i paralaksa",
+      "description": "Dodaj nowoczesne efekty ruchu jednym kliknięciem"
+    },
+    "export": {
+      "title": "Statyczny eksport",
+      "description": "Pobierz jako HTML/CSS/JS. Hostuj gdziekolwiek"
+    },
+    "i18n": {
+      "title": "Wiele języków",
+      "description": "Wbudowane wsparcie dla EN, UA, RU, PL"
+    }
+  },
+  "templates": {
+    "title": "Piękne szablony",
+    "subtitle": "Zacznij od profesjonalnie zaprojektowanych szablonów",
+    "minimal": "Minimalistyczny",
+    "creative": "Kreatywny",
+    "landing3d": "Landing 3D",
+    "useTemplate": "Użyj tego szablonu"
+  },
+  "pricing": {
+    "title": "Prosty cennik",
+    "subtitle": "Wybierz plan dla swoich potrzeb",
+    "free": {
+      "name": "Darmowy",
+      "price": "$0",
+      "period": "na zawsze",
+      "features": [
+        "1 projekt",
+        "5 eksportów miesięcznie",
+        "Wszystkie szablony",
+        "Podstawowe wsparcie"
+      ]
+    },
+    "pro": {
+      "name": "Pro",
+      "price": "$12",
+      "period": "miesięcznie",
+      "features": [
+        "Nieograniczone projekty",
+        "Nieograniczone eksporty",
+        "Priorytetowe wsparcie",
+        "Własna domena"
+      ]
+    }
+  },
+  "faq": {
+    "title": "Najczęściej zadawane pytania",
+    "q1": {
+      "q": "Czy potrzebuję umiejętności kodowania?",
+      "a": "Nie! Wizualny edytor pozwala tworzyć portfolio bez kodu."
+    },
+    "q2": {
+      "q": "Czy mogę wyeksportować stronę?",
+      "a": "Tak, otrzymasz ZIP z HTML/CSS/JS, który działa wszędzie."
+    },
+    "q3": {
+      "q": "Czy hero 3D jest włączony?",
+      "a": "Tak, szablon 3D Landing zawiera hero three.js z automatycznym fallbackiem."
+    },
+    "q4": {
+      "q": "Jakie języki są obsługiwane?",
+      "a": "Treść obsługuje EN, UA, RU, PL z łatwą lokalizacją."
+    }
+  },
+  "footer": {
+    "tagline": "Profesjonalny kreator portfolio dla nowoczesnej sieci",
+    "product": "Produkt",
+    "resources": "Zasoby",
+    "legal": "Prawne",
+    "templates": "Szablony",
+    "pricing": "Cennik",
+    "docs": "Dokumentacja",
+    "changelog": "Historia zmian",
+    "terms": "Warunki korzystania",
+    "privacy": "Polityka prywatności"
+  }
+}
